@@ -17,10 +17,10 @@ The assistant combines retrieval (semantic search) with generation, delivering m
 
 ## 🔑 Features
 
-- 📄 **Document Ingestion Pipeline** – preprocess financial text and extract sections
-- 🧠 **Embeddings + Vector Store** – store vectorized financial data for fast lookup
-- 🔍 **Semantic Search Retrieval** – find relevant context based on query similarity
-- 💬 **RAG-based LLM Answers** – incorporate retrieved context into natural language responses
+- 📄 Document Ingestion Pipeline – preprocess financial text and extract sections
+- 🧠 Embeddings + Vector Store – store vectorized financial data for fast lookup
+- 🔍 Semantic Search Retrieval – find relevant context based on query similarity
+- 💬 RAG-based LLM Answers – incorporate retrieved context into natural language responses
 - 📊 Example notebooks and API routes for rapid experimentation
 
 ## 📂 Repository Structure
