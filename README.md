@@ -1,7 +1,7 @@
 
 
-```markdown
-# Financial Analysis Assistant (RAG)
+
+## Financial Analysis Assistant (RAG)
 
 A Retrieval-Augmented Generation (RAG) powered Financial Analysis Assistant that uses semantic embeddings and a vector store to answer financial questions with contextual understanding. This project enables users to analyze financial data and documents (e.g., earnings reports, balance sheets) using Natural Language.
 
@@ -126,5 +126,3 @@ Contributions are welcome! Please open a pull request or issue with detailed inf
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for details.
-
-If you want, I can tailor this README further using **your actual file structure** and a short description of how your system works (e.g., what models you use, which vector DB, example outputs).
