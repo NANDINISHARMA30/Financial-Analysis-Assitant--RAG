@@ -1,6 +1,3 @@
-
-
-
 ## Financial Analysis Assistant (RAG)
 
 A Retrieval-Augmented Generation (RAG) powered Financial Analysis Assistant that uses semantic embeddings and a vector store to answer financial questions with contextual understanding. This project enables users to analyze financial data and documents (e.g., earnings reports, balance sheets) using Natural Language.
