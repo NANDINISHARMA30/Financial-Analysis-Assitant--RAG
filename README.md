@@ -116,7 +116,7 @@ From Q1 to Q4 2024, the net profit margin improved from 12.2% to 14.8% indicatin
 ```
 
 
-## 🧑‍💻 Contributing
+## 🧑‍💻 Contributing-
 
 Contributions are welcome! Please open a pull request or issue with detailed information. Follow the repo guidelines before submitting.
 
