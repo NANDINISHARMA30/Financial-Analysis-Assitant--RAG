@@ -8,7 +8,7 @@ This repository implements a RAG workflow for financial analysis:
 - Ingestion of financial text data (annual reports, PDFs, CSVs)
 - Embedding & Indexing using modern NLP models
 - Contextual Retrieval with a vector database
-- Answer Generation via a Large Language Model (LLM)
+- Answer Generation via a Large Language Model (LLM).
 
 The assistant combines retrieval (semantic search) with generation, delivering more accurate and context-aware explanations to financial questions.
 
