@@ -34,7 +34,7 @@ The assistant combines retrieval (semantic search) with generation, delivering m
 
 ````
 
-## 🛠️ Requirements
+## 🛠️ Requirements--
 
 - Python 3.10+
 - `langchain`, `sentence-transformers`, `faiss-cpu` or another vector store
